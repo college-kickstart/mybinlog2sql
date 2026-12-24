@@ -11,9 +11,14 @@
   },
   "dependencies": {
     "dotenv": "^18.0.10",
-    "mysql2": "^3.26.6"
+    "mysql2": "^3.27.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
+  },
+  "pnpm": {
+    "overrides": {
+      "minimatch": "^11.0.22"
+    }
   }
 }
